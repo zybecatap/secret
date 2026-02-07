@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(#eaf4ff, #ffffff);
+    font-family: 'Playfair Display', serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.letter-container {
+    background: white;
+    padding: 40px;
+    max-width: 500px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 90, 160, 0.15);
+    text-align: center;
+}
+
+h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 42px;
+    margin-bottom: 20px;
+    color: #4a90e2;
+}
+
+.letter {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+    color: #3b3b3b;
+}
+
+.signature {
+    margin-top: 30px;
+    font-family: 'Dancing Script', cursive;
+    font-size: 24px;
+    color: #4a90e2;
+}
